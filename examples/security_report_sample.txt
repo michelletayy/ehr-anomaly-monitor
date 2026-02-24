@@ -1,0 +1,4444 @@
+=== AI SECURITY REVIEW REPORT ===
+Generated: 2026-02-23 23:10:22.342159
+System: Simulated EHR Monitoring Environment
+--------------------------------------------------
+
+User Under Review: billing_29
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+6 events on 2026-02-02 (z=3.17)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_30
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+6 events on 2026-02-02 (z=3.47)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_36
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+5 events on 2026-02-05 (z=3.02)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_4
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-02-07 (z=3.12)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_18
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+9 events on 2026-02-23 (z=4.18)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_32
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-02-05 (z=3.24)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_37
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+8 events on 2026-02-10 (z=3.74)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_39
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-02-02 (z=3.27)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_1
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-02-05 (z=3.14)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_32
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+6 events on 2026-02-07 (z=3.09)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_34
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+6 events on 2026-02-17 (z=3.43)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_35
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+6 events on 2026-02-15 (z=3.19)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_37
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+10 events on 2026-02-07 (z=3.74)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_8
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-02-05 (z=3.43)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_17
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+6 events on 2026-02-22 (z=3.05)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_19
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-02-16 (z=3.32)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_26
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-01-30 (z=3.02)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_33
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-01-26 (z=3.20)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_36
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-02-14 (z=3.54)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_37
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-02-01 (z=3.13)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_4
+Risk Level: HIGH
+Detection Signal: volume_spike
+
+Observed Behavior:
+7 events on 2026-01-26 (z=3.02)
+
+Why This Matters:
+Unusual spike in daily EHR activity (z>=3)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_1
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+17/57 after-hours (29.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_10
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+29/63 after-hours (46.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_11
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+30/70 after-hours (42.9%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_12
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+18/58 after-hours (31.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_13
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/51 after-hours (41.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_14
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+23/65 after-hours (35.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_15
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+26/64 after-hours (40.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_16
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/81 after-hours (33.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_17
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/68 after-hours (39.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_18
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/52 after-hours (38.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_19
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/69 after-hours (39.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_2
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/65 after-hours (30.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_20
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+32/76 after-hours (42.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_21
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+23/72 after-hours (31.9%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_22
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/65 after-hours (38.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_23
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+22/59 after-hours (37.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_24
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/65 after-hours (38.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_25
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/72 after-hours (33.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_26
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/48 after-hours (39.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_27
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+16/53 after-hours (30.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_28
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+18/59 after-hours (30.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_29
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+16/57 after-hours (28.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_3
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/53 after-hours (37.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_30
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/51 after-hours (47.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_31
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/72 after-hours (34.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_32
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+28/75 after-hours (37.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_33
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+30/70 after-hours (42.9%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_34
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+23/66 after-hours (34.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_35
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+26/60 after-hours (43.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_36
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/55 after-hours (34.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_37
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+36/80 after-hours (45.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_38
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/65 after-hours (32.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_39
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/75 after-hours (26.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_4
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+23/67 after-hours (34.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_40
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+28/66 after-hours (42.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_5
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+13/52 after-hours (25.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_6
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+37/70 after-hours (52.9%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_7
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+22/59 after-hours (37.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_8
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+34/65 after-hours (52.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_9
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+17/57 after-hours (29.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_1
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+17/55 after-hours (30.9%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_10
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+17/44 after-hours (38.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_11
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/57 after-hours (33.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_12
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/59 after-hours (32.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_13
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/57 after-hours (42.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_14
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+28/64 after-hours (43.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_15
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+13/49 after-hours (26.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_16
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/48 after-hours (43.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_17
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+32/67 after-hours (47.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_18
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/64 after-hours (32.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_19
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/48 after-hours (39.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_2
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+29/68 after-hours (42.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_20
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+33/76 after-hours (43.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_21
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+26/59 after-hours (44.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_22
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+32/73 after-hours (43.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_23
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/67 after-hours (35.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_24
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/57 after-hours (36.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_25
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/66 after-hours (31.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_26
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+23/69 after-hours (33.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_27
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+23/71 after-hours (32.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_28
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/48 after-hours (39.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_29
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+22/54 after-hours (40.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_3
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/68 after-hours (35.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_30
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+29/62 after-hours (46.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_31
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+30/65 after-hours (46.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_32
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/57 after-hours (42.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_33
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+18/58 after-hours (31.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_34
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/61 after-hours (41.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_35
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/69 after-hours (34.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_36
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/57 after-hours (42.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_37
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+26/65 after-hours (40.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_38
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/67 after-hours (29.9%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_39
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/66 after-hours (28.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_4
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/75 after-hours (32.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_40
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/66 after-hours (31.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_5
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/61 after-hours (32.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_6
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/60 after-hours (33.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_7
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+26/68 after-hours (38.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_8
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+28/75 after-hours (37.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_9
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/54 after-hours (35.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_1
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/55 after-hours (45.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_10
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/67 after-hours (40.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_11
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+16/50 after-hours (32.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_12
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/79 after-hours (34.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_13
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+29/64 after-hours (45.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_14
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/58 after-hours (43.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_15
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/53 after-hours (47.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_16
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+33/71 after-hours (46.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_17
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/61 after-hours (34.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_18
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/68 after-hours (36.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_19
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+18/56 after-hours (32.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_2
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+29/74 after-hours (39.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_20
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/51 after-hours (39.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_21
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+29/69 after-hours (42.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_22
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/52 after-hours (38.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_23
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/52 after-hours (38.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_24
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+28/62 after-hours (45.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_25
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/67 after-hours (40.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_26
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/73 after-hours (37.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_27
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+26/69 after-hours (37.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_28
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+23/52 after-hours (44.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_29
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/48 after-hours (39.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_3
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/57 after-hours (35.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_30
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+28/58 after-hours (48.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_31
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+23/71 after-hours (32.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_32
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/67 after-hours (40.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_33
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+18/56 after-hours (32.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_34
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/65 after-hours (38.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_35
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+18/51 after-hours (35.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_36
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+22/71 after-hours (31.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_37
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/74 after-hours (36.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_38
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/76 after-hours (35.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_39
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/55 after-hours (43.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_4
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+16/37 after-hours (43.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_40
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+26/72 after-hours (36.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_5
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+28/80 after-hours (35.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_6
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+18/55 after-hours (32.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_7
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/60 after-hours (31.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_8
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/71 after-hours (35.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_9
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+29/61 after-hours (47.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_1
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+22/60 after-hours (36.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_10
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/57 after-hours (42.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_11
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/63 after-hours (31.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_12
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/59 after-hours (42.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_13
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+33/70 after-hours (47.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_14
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/59 after-hours (42.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_15
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/57 after-hours (42.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_16
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+31/62 after-hours (50.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_17
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+18/58 after-hours (31.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_18
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/61 after-hours (39.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_19
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+16/53 after-hours (30.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_2
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/52 after-hours (40.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_20
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+31/78 after-hours (39.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_21
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+22/53 after-hours (41.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_22
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/63 after-hours (33.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_23
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/74 after-hours (28.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_24
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+18/52 after-hours (34.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_25
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+33/72 after-hours (45.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_26
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/69 after-hours (27.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_27
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/58 after-hours (34.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_28
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+31/63 after-hours (49.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_29
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/65 after-hours (36.9%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_3
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+34/70 after-hours (48.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_30
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/55 after-hours (38.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_31
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/57 after-hours (36.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_32
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/60 after-hours (31.7%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_33
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+25/64 after-hours (39.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_34
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+20/66 after-hours (30.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_35
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+22/53 after-hours (41.5%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_36
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+22/61 after-hours (36.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_37
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+26/71 after-hours (36.6%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_38
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+26/65 after-hours (40.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_39
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/54 after-hours (35.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_4
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+32/80 after-hours (40.0%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_40
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+24/67 after-hours (35.8%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_5
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+30/61 after-hours (49.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_6
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/57 after-hours (47.4%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_7
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+27/64 after-hours (42.2%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_8
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+19/61 after-hours (31.1%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_9
+Risk Level: MED
+Detection Signal: after_hours
+
+Observed Behavior:
+21/67 after-hours (31.3%)
+
+Why This Matters:
+High rate of after-hours access (>=25%)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_11
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.43% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_12
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (5.17% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_13
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+4 export events (7.84% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_14
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.54% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_15
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.12% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_17
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (2.94% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_18
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+4 export events (7.69% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_19
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.45% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_20
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.32% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_21
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+4 export events (5.56% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_22
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.54% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_23
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.39% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_25
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.39% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_26
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (2.08% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_28
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.69% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_29
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (5.26% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_30
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.92% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_32
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (4.00% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_33
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (2.86% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_34
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.03% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_35
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.67% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_37
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.25% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_39
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.33% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_40
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.03% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_6
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+4 export events (5.71% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_7
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.69% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_8
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.08% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_9
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+4 export events (7.02% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_1
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (5.45% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_11
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.75% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_12
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.69% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_14
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.56% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_15
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (4.08% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_16
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+4 export events (8.33% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_17
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.49% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_19
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (4.17% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_2
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (2.94% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_20
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.32% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_21
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.69% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_24
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.51% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_26
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.45% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_27
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (2.82% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_28
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (4.17% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_3
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.47% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_31
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.54% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_34
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.28% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_36
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.75% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_38
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.49% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_40
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.03% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_5
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.64% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_7
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.47% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_8
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.33% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_1
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.82% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_10
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (4.48% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_11
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (4.00% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_13
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.12% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_14
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.72% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_15
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.89% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_16
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.41% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_17
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+4 export events (6.56% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_18
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.47% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_19
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.57% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_2
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (2.70% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_20
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.92% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_21
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (2.90% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_22
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (5.77% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_25
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.49% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_26
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.37% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_28
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.92% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_29
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (4.17% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_3
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.51% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_30
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (5.17% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_31
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (4.23% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_32
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.49% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_33
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+4 export events (7.14% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_35
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.96% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_36
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (2.82% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_37
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.35% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_38
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (3.95% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_39
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.82% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_5
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+4 export events (5.00% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_8
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.41% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_9
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.28% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_10
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (5.26% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_13
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (2.86% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_14
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (5.08% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_15
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.75% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_19
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.77% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_2
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.92% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_20
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.28% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_22
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.17% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_23
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.35% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_24
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.92% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_25
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (4.17% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_26
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.45% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_27
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+2 export events (3.45% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_3
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.43% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_30
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.82% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_31
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+3 export events (5.26% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_33
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+5 export events (7.81% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_34
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.52% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_36
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.64% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_39
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.85% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_4
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.25% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_40
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.49% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_6
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.75% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_7
+Risk Level: HIGH
+Detection Signal: export
+
+Observed Behavior:
+1 export events (1.56% of activity)
+
+Why This Matters:
+Export activity detected (potential data exfiltration)
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_13
+Risk Level: HIGH
+Detection Signal: ml_behavioral_anomaly
+
+Observed Behavior:
+IsolationForest detected abnormal behavior pattern
+
+Why This Matters:
+AI detected multivariate behavioral anomaly
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_5
+Risk Level: HIGH
+Detection Signal: ml_behavioral_anomaly
+
+Observed Behavior:
+IsolationForest detected abnormal behavior pattern
+
+Why This Matters:
+AI detected multivariate behavioral anomaly
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_6
+Risk Level: HIGH
+Detection Signal: ml_behavioral_anomaly
+
+Observed Behavior:
+IsolationForest detected abnormal behavior pattern
+
+Why This Matters:
+AI detected multivariate behavioral anomaly
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: billing_8
+Risk Level: HIGH
+Detection Signal: ml_behavioral_anomaly
+
+Observed Behavior:
+IsolationForest detected abnormal behavior pattern
+
+Why This Matters:
+AI detected multivariate behavioral anomaly
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_15
+Risk Level: HIGH
+Detection Signal: ml_behavioral_anomaly
+
+Observed Behavior:
+IsolationForest detected abnormal behavior pattern
+
+Why This Matters:
+AI detected multivariate behavioral anomaly
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: doctor_16
+Risk Level: HIGH
+Detection Signal: ml_behavioral_anomaly
+
+Observed Behavior:
+IsolationForest detected abnormal behavior pattern
+
+Why This Matters:
+AI detected multivariate behavioral anomaly
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: lab_4
+Risk Level: HIGH
+Detection Signal: ml_behavioral_anomaly
+
+Observed Behavior:
+IsolationForest detected abnormal behavior pattern
+
+Why This Matters:
+AI detected multivariate behavioral anomaly
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------
+
+User Under Review: nurse_33
+Risk Level: HIGH
+Detection Signal: ml_behavioral_anomaly
+
+Observed Behavior:
+IsolationForest detected abnormal behavior pattern
+
+Why This Matters:
+AI detected multivariate behavioral anomaly
+
+Recommended Action:
+Initiate compliance review and validate access justification.
+
+--------------------------------------------------

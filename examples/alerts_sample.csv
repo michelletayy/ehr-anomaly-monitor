@@ -1,0 +1,297 @@
+user_id,risk,signal,details,reason,risk_score
+billing_29,HIGH,volume_spike,6 events on 2026-02-02 (z=3.17),Unusual spike in daily EHR activity (z>=3),70
+billing_30,HIGH,volume_spike,6 events on 2026-02-02 (z=3.47),Unusual spike in daily EHR activity (z>=3),70
+billing_36,HIGH,volume_spike,5 events on 2026-02-05 (z=3.02),Unusual spike in daily EHR activity (z>=3),70
+billing_4,HIGH,volume_spike,7 events on 2026-02-07 (z=3.12),Unusual spike in daily EHR activity (z>=3),70
+doctor_18,HIGH,volume_spike,9 events on 2026-02-23 (z=4.18),Unusual spike in daily EHR activity (z>=3),70
+doctor_32,HIGH,volume_spike,7 events on 2026-02-05 (z=3.24),Unusual spike in daily EHR activity (z>=3),70
+doctor_37,HIGH,volume_spike,8 events on 2026-02-10 (z=3.74),Unusual spike in daily EHR activity (z>=3),70
+doctor_39,HIGH,volume_spike,7 events on 2026-02-02 (z=3.27),Unusual spike in daily EHR activity (z>=3),70
+lab_1,HIGH,volume_spike,7 events on 2026-02-05 (z=3.14),Unusual spike in daily EHR activity (z>=3),70
+lab_32,HIGH,volume_spike,6 events on 2026-02-07 (z=3.09),Unusual spike in daily EHR activity (z>=3),70
+lab_34,HIGH,volume_spike,6 events on 2026-02-17 (z=3.43),Unusual spike in daily EHR activity (z>=3),70
+lab_35,HIGH,volume_spike,6 events on 2026-02-15 (z=3.19),Unusual spike in daily EHR activity (z>=3),70
+lab_37,HIGH,volume_spike,10 events on 2026-02-07 (z=3.74),Unusual spike in daily EHR activity (z>=3),70
+lab_8,HIGH,volume_spike,7 events on 2026-02-05 (z=3.43),Unusual spike in daily EHR activity (z>=3),70
+nurse_17,HIGH,volume_spike,6 events on 2026-02-22 (z=3.05),Unusual spike in daily EHR activity (z>=3),70
+nurse_19,HIGH,volume_spike,7 events on 2026-02-16 (z=3.32),Unusual spike in daily EHR activity (z>=3),70
+nurse_26,HIGH,volume_spike,7 events on 2026-01-30 (z=3.02),Unusual spike in daily EHR activity (z>=3),70
+nurse_33,HIGH,volume_spike,7 events on 2026-01-26 (z=3.20),Unusual spike in daily EHR activity (z>=3),70
+nurse_36,HIGH,volume_spike,7 events on 2026-02-14 (z=3.54),Unusual spike in daily EHR activity (z>=3),70
+nurse_37,HIGH,volume_spike,7 events on 2026-02-01 (z=3.13),Unusual spike in daily EHR activity (z>=3),70
+nurse_4,HIGH,volume_spike,7 events on 2026-01-26 (z=3.02),Unusual spike in daily EHR activity (z>=3),70
+billing_1,MED,after_hours,17/57 after-hours (29.8%),High rate of after-hours access (>=25%),40
+billing_10,MED,after_hours,29/63 after-hours (46.0%),High rate of after-hours access (>=25%),40
+billing_11,MED,after_hours,30/70 after-hours (42.9%),High rate of after-hours access (>=25%),40
+billing_12,MED,after_hours,18/58 after-hours (31.0%),High rate of after-hours access (>=25%),40
+billing_13,MED,after_hours,21/51 after-hours (41.2%),High rate of after-hours access (>=25%),40
+billing_14,MED,after_hours,23/65 after-hours (35.4%),High rate of after-hours access (>=25%),40
+billing_15,MED,after_hours,26/64 after-hours (40.6%),High rate of after-hours access (>=25%),40
+billing_16,MED,after_hours,27/81 after-hours (33.3%),High rate of after-hours access (>=25%),40
+billing_17,MED,after_hours,27/68 after-hours (39.7%),High rate of after-hours access (>=25%),40
+billing_18,MED,after_hours,20/52 after-hours (38.5%),High rate of after-hours access (>=25%),40
+billing_19,MED,after_hours,27/69 after-hours (39.1%),High rate of after-hours access (>=25%),40
+billing_2,MED,after_hours,20/65 after-hours (30.8%),High rate of after-hours access (>=25%),40
+billing_20,MED,after_hours,32/76 after-hours (42.1%),High rate of after-hours access (>=25%),40
+billing_21,MED,after_hours,23/72 after-hours (31.9%),High rate of after-hours access (>=25%),40
+billing_22,MED,after_hours,25/65 after-hours (38.5%),High rate of after-hours access (>=25%),40
+billing_23,MED,after_hours,22/59 after-hours (37.3%),High rate of after-hours access (>=25%),40
+billing_24,MED,after_hours,25/65 after-hours (38.5%),High rate of after-hours access (>=25%),40
+billing_25,MED,after_hours,24/72 after-hours (33.3%),High rate of after-hours access (>=25%),40
+billing_26,MED,after_hours,19/48 after-hours (39.6%),High rate of after-hours access (>=25%),40
+billing_27,MED,after_hours,16/53 after-hours (30.2%),High rate of after-hours access (>=25%),40
+billing_28,MED,after_hours,18/59 after-hours (30.5%),High rate of after-hours access (>=25%),40
+billing_29,MED,after_hours,16/57 after-hours (28.1%),High rate of after-hours access (>=25%),40
+billing_3,MED,after_hours,20/53 after-hours (37.7%),High rate of after-hours access (>=25%),40
+billing_30,MED,after_hours,24/51 after-hours (47.1%),High rate of after-hours access (>=25%),40
+billing_31,MED,after_hours,25/72 after-hours (34.7%),High rate of after-hours access (>=25%),40
+billing_32,MED,after_hours,28/75 after-hours (37.3%),High rate of after-hours access (>=25%),40
+billing_33,MED,after_hours,30/70 after-hours (42.9%),High rate of after-hours access (>=25%),40
+billing_34,MED,after_hours,23/66 after-hours (34.8%),High rate of after-hours access (>=25%),40
+billing_35,MED,after_hours,26/60 after-hours (43.3%),High rate of after-hours access (>=25%),40
+billing_36,MED,after_hours,19/55 after-hours (34.5%),High rate of after-hours access (>=25%),40
+billing_37,MED,after_hours,36/80 after-hours (45.0%),High rate of after-hours access (>=25%),40
+billing_38,MED,after_hours,21/65 after-hours (32.3%),High rate of after-hours access (>=25%),40
+billing_39,MED,after_hours,20/75 after-hours (26.7%),High rate of after-hours access (>=25%),40
+billing_4,MED,after_hours,23/67 after-hours (34.3%),High rate of after-hours access (>=25%),40
+billing_40,MED,after_hours,28/66 after-hours (42.4%),High rate of after-hours access (>=25%),40
+billing_5,MED,after_hours,13/52 after-hours (25.0%),High rate of after-hours access (>=25%),40
+billing_6,MED,after_hours,37/70 after-hours (52.9%),High rate of after-hours access (>=25%),40
+billing_7,MED,after_hours,22/59 after-hours (37.3%),High rate of after-hours access (>=25%),40
+billing_8,MED,after_hours,34/65 after-hours (52.3%),High rate of after-hours access (>=25%),40
+billing_9,MED,after_hours,17/57 after-hours (29.8%),High rate of after-hours access (>=25%),40
+doctor_1,MED,after_hours,17/55 after-hours (30.9%),High rate of after-hours access (>=25%),40
+doctor_10,MED,after_hours,17/44 after-hours (38.6%),High rate of after-hours access (>=25%),40
+doctor_11,MED,after_hours,19/57 after-hours (33.3%),High rate of after-hours access (>=25%),40
+doctor_12,MED,after_hours,19/59 after-hours (32.2%),High rate of after-hours access (>=25%),40
+doctor_13,MED,after_hours,24/57 after-hours (42.1%),High rate of after-hours access (>=25%),40
+doctor_14,MED,after_hours,28/64 after-hours (43.8%),High rate of after-hours access (>=25%),40
+doctor_15,MED,after_hours,13/49 after-hours (26.5%),High rate of after-hours access (>=25%),40
+doctor_16,MED,after_hours,21/48 after-hours (43.8%),High rate of after-hours access (>=25%),40
+doctor_17,MED,after_hours,32/67 after-hours (47.8%),High rate of after-hours access (>=25%),40
+doctor_18,MED,after_hours,21/64 after-hours (32.8%),High rate of after-hours access (>=25%),40
+doctor_19,MED,after_hours,19/48 after-hours (39.6%),High rate of after-hours access (>=25%),40
+doctor_2,MED,after_hours,29/68 after-hours (42.6%),High rate of after-hours access (>=25%),40
+doctor_20,MED,after_hours,33/76 after-hours (43.4%),High rate of after-hours access (>=25%),40
+doctor_21,MED,after_hours,26/59 after-hours (44.1%),High rate of after-hours access (>=25%),40
+doctor_22,MED,after_hours,32/73 after-hours (43.8%),High rate of after-hours access (>=25%),40
+doctor_23,MED,after_hours,24/67 after-hours (35.8%),High rate of after-hours access (>=25%),40
+doctor_24,MED,after_hours,21/57 after-hours (36.8%),High rate of after-hours access (>=25%),40
+doctor_25,MED,after_hours,21/66 after-hours (31.8%),High rate of after-hours access (>=25%),40
+doctor_26,MED,after_hours,23/69 after-hours (33.3%),High rate of after-hours access (>=25%),40
+doctor_27,MED,after_hours,23/71 after-hours (32.4%),High rate of after-hours access (>=25%),40
+doctor_28,MED,after_hours,19/48 after-hours (39.6%),High rate of after-hours access (>=25%),40
+doctor_29,MED,after_hours,22/54 after-hours (40.7%),High rate of after-hours access (>=25%),40
+doctor_3,MED,after_hours,24/68 after-hours (35.3%),High rate of after-hours access (>=25%),40
+doctor_30,MED,after_hours,29/62 after-hours (46.8%),High rate of after-hours access (>=25%),40
+doctor_31,MED,after_hours,30/65 after-hours (46.2%),High rate of after-hours access (>=25%),40
+doctor_32,MED,after_hours,24/57 after-hours (42.1%),High rate of after-hours access (>=25%),40
+doctor_33,MED,after_hours,18/58 after-hours (31.0%),High rate of after-hours access (>=25%),40
+doctor_34,MED,after_hours,25/61 after-hours (41.0%),High rate of after-hours access (>=25%),40
+doctor_35,MED,after_hours,24/69 after-hours (34.8%),High rate of after-hours access (>=25%),40
+doctor_36,MED,after_hours,24/57 after-hours (42.1%),High rate of after-hours access (>=25%),40
+doctor_37,MED,after_hours,26/65 after-hours (40.0%),High rate of after-hours access (>=25%),40
+doctor_38,MED,after_hours,20/67 after-hours (29.9%),High rate of after-hours access (>=25%),40
+doctor_39,MED,after_hours,19/66 after-hours (28.8%),High rate of after-hours access (>=25%),40
+doctor_4,MED,after_hours,24/75 after-hours (32.0%),High rate of after-hours access (>=25%),40
+doctor_40,MED,after_hours,21/66 after-hours (31.8%),High rate of after-hours access (>=25%),40
+doctor_5,MED,after_hours,20/61 after-hours (32.8%),High rate of after-hours access (>=25%),40
+doctor_6,MED,after_hours,20/60 after-hours (33.3%),High rate of after-hours access (>=25%),40
+doctor_7,MED,after_hours,26/68 after-hours (38.2%),High rate of after-hours access (>=25%),40
+doctor_8,MED,after_hours,28/75 after-hours (37.3%),High rate of after-hours access (>=25%),40
+doctor_9,MED,after_hours,19/54 after-hours (35.2%),High rate of after-hours access (>=25%),40
+lab_1,MED,after_hours,25/55 after-hours (45.5%),High rate of after-hours access (>=25%),40
+lab_10,MED,after_hours,27/67 after-hours (40.3%),High rate of after-hours access (>=25%),40
+lab_11,MED,after_hours,16/50 after-hours (32.0%),High rate of after-hours access (>=25%),40
+lab_12,MED,after_hours,27/79 after-hours (34.2%),High rate of after-hours access (>=25%),40
+lab_13,MED,after_hours,29/64 after-hours (45.3%),High rate of after-hours access (>=25%),40
+lab_14,MED,after_hours,25/58 after-hours (43.1%),High rate of after-hours access (>=25%),40
+lab_15,MED,after_hours,25/53 after-hours (47.2%),High rate of after-hours access (>=25%),40
+lab_16,MED,after_hours,33/71 after-hours (46.5%),High rate of after-hours access (>=25%),40
+lab_17,MED,after_hours,21/61 after-hours (34.4%),High rate of after-hours access (>=25%),40
+lab_18,MED,after_hours,25/68 after-hours (36.8%),High rate of after-hours access (>=25%),40
+lab_19,MED,after_hours,18/56 after-hours (32.1%),High rate of after-hours access (>=25%),40
+lab_2,MED,after_hours,29/74 after-hours (39.2%),High rate of after-hours access (>=25%),40
+lab_20,MED,after_hours,20/51 after-hours (39.2%),High rate of after-hours access (>=25%),40
+lab_21,MED,after_hours,29/69 after-hours (42.0%),High rate of after-hours access (>=25%),40
+lab_22,MED,after_hours,20/52 after-hours (38.5%),High rate of after-hours access (>=25%),40
+lab_23,MED,after_hours,20/52 after-hours (38.5%),High rate of after-hours access (>=25%),40
+lab_24,MED,after_hours,28/62 after-hours (45.2%),High rate of after-hours access (>=25%),40
+lab_25,MED,after_hours,27/67 after-hours (40.3%),High rate of after-hours access (>=25%),40
+lab_26,MED,after_hours,27/73 after-hours (37.0%),High rate of after-hours access (>=25%),40
+lab_27,MED,after_hours,26/69 after-hours (37.7%),High rate of after-hours access (>=25%),40
+lab_28,MED,after_hours,23/52 after-hours (44.2%),High rate of after-hours access (>=25%),40
+lab_29,MED,after_hours,19/48 after-hours (39.6%),High rate of after-hours access (>=25%),40
+lab_3,MED,after_hours,20/57 after-hours (35.1%),High rate of after-hours access (>=25%),40
+lab_30,MED,after_hours,28/58 after-hours (48.3%),High rate of after-hours access (>=25%),40
+lab_31,MED,after_hours,23/71 after-hours (32.4%),High rate of after-hours access (>=25%),40
+lab_32,MED,after_hours,27/67 after-hours (40.3%),High rate of after-hours access (>=25%),40
+lab_33,MED,after_hours,18/56 after-hours (32.1%),High rate of after-hours access (>=25%),40
+lab_34,MED,after_hours,25/65 after-hours (38.5%),High rate of after-hours access (>=25%),40
+lab_35,MED,after_hours,18/51 after-hours (35.3%),High rate of after-hours access (>=25%),40
+lab_36,MED,after_hours,22/71 after-hours (31.0%),High rate of after-hours access (>=25%),40
+lab_37,MED,after_hours,27/74 after-hours (36.5%),High rate of after-hours access (>=25%),40
+lab_38,MED,after_hours,27/76 after-hours (35.5%),High rate of after-hours access (>=25%),40
+lab_39,MED,after_hours,24/55 after-hours (43.6%),High rate of after-hours access (>=25%),40
+lab_4,MED,after_hours,16/37 after-hours (43.2%),High rate of after-hours access (>=25%),40
+lab_40,MED,after_hours,26/72 after-hours (36.1%),High rate of after-hours access (>=25%),40
+lab_5,MED,after_hours,28/80 after-hours (35.0%),High rate of after-hours access (>=25%),40
+lab_6,MED,after_hours,18/55 after-hours (32.7%),High rate of after-hours access (>=25%),40
+lab_7,MED,after_hours,19/60 after-hours (31.7%),High rate of after-hours access (>=25%),40
+lab_8,MED,after_hours,25/71 after-hours (35.2%),High rate of after-hours access (>=25%),40
+lab_9,MED,after_hours,29/61 after-hours (47.5%),High rate of after-hours access (>=25%),40
+nurse_1,MED,after_hours,22/60 after-hours (36.7%),High rate of after-hours access (>=25%),40
+nurse_10,MED,after_hours,24/57 after-hours (42.1%),High rate of after-hours access (>=25%),40
+nurse_11,MED,after_hours,20/63 after-hours (31.7%),High rate of after-hours access (>=25%),40
+nurse_12,MED,after_hours,25/59 after-hours (42.4%),High rate of after-hours access (>=25%),40
+nurse_13,MED,after_hours,33/70 after-hours (47.1%),High rate of after-hours access (>=25%),40
+nurse_14,MED,after_hours,25/59 after-hours (42.4%),High rate of after-hours access (>=25%),40
+nurse_15,MED,after_hours,24/57 after-hours (42.1%),High rate of after-hours access (>=25%),40
+nurse_16,MED,after_hours,31/62 after-hours (50.0%),High rate of after-hours access (>=25%),40
+nurse_17,MED,after_hours,18/58 after-hours (31.0%),High rate of after-hours access (>=25%),40
+nurse_18,MED,after_hours,24/61 after-hours (39.3%),High rate of after-hours access (>=25%),40
+nurse_19,MED,after_hours,16/53 after-hours (30.2%),High rate of after-hours access (>=25%),40
+nurse_2,MED,after_hours,21/52 after-hours (40.4%),High rate of after-hours access (>=25%),40
+nurse_20,MED,after_hours,31/78 after-hours (39.7%),High rate of after-hours access (>=25%),40
+nurse_21,MED,after_hours,22/53 after-hours (41.5%),High rate of after-hours access (>=25%),40
+nurse_22,MED,after_hours,21/63 after-hours (33.3%),High rate of after-hours access (>=25%),40
+nurse_23,MED,after_hours,21/74 after-hours (28.4%),High rate of after-hours access (>=25%),40
+nurse_24,MED,after_hours,18/52 after-hours (34.6%),High rate of after-hours access (>=25%),40
+nurse_25,MED,after_hours,33/72 after-hours (45.8%),High rate of after-hours access (>=25%),40
+nurse_26,MED,after_hours,19/69 after-hours (27.5%),High rate of after-hours access (>=25%),40
+nurse_27,MED,after_hours,20/58 after-hours (34.5%),High rate of after-hours access (>=25%),40
+nurse_28,MED,after_hours,31/63 after-hours (49.2%),High rate of after-hours access (>=25%),40
+nurse_29,MED,after_hours,24/65 after-hours (36.9%),High rate of after-hours access (>=25%),40
+nurse_3,MED,after_hours,34/70 after-hours (48.6%),High rate of after-hours access (>=25%),40
+nurse_30,MED,after_hours,21/55 after-hours (38.2%),High rate of after-hours access (>=25%),40
+nurse_31,MED,after_hours,21/57 after-hours (36.8%),High rate of after-hours access (>=25%),40
+nurse_32,MED,after_hours,19/60 after-hours (31.7%),High rate of after-hours access (>=25%),40
+nurse_33,MED,after_hours,25/64 after-hours (39.1%),High rate of after-hours access (>=25%),40
+nurse_34,MED,after_hours,20/66 after-hours (30.3%),High rate of after-hours access (>=25%),40
+nurse_35,MED,after_hours,22/53 after-hours (41.5%),High rate of after-hours access (>=25%),40
+nurse_36,MED,after_hours,22/61 after-hours (36.1%),High rate of after-hours access (>=25%),40
+nurse_37,MED,after_hours,26/71 after-hours (36.6%),High rate of after-hours access (>=25%),40
+nurse_38,MED,after_hours,26/65 after-hours (40.0%),High rate of after-hours access (>=25%),40
+nurse_39,MED,after_hours,19/54 after-hours (35.2%),High rate of after-hours access (>=25%),40
+nurse_4,MED,after_hours,32/80 after-hours (40.0%),High rate of after-hours access (>=25%),40
+nurse_40,MED,after_hours,24/67 after-hours (35.8%),High rate of after-hours access (>=25%),40
+nurse_5,MED,after_hours,30/61 after-hours (49.2%),High rate of after-hours access (>=25%),40
+nurse_6,MED,after_hours,27/57 after-hours (47.4%),High rate of after-hours access (>=25%),40
+nurse_7,MED,after_hours,27/64 after-hours (42.2%),High rate of after-hours access (>=25%),40
+nurse_8,MED,after_hours,19/61 after-hours (31.1%),High rate of after-hours access (>=25%),40
+nurse_9,MED,after_hours,21/67 after-hours (31.3%),High rate of after-hours access (>=25%),40
+billing_11,HIGH,export,1 export events (1.43% of activity),Export activity detected (potential data exfiltration),80
+billing_12,HIGH,export,3 export events (5.17% of activity),Export activity detected (potential data exfiltration),80
+billing_13,HIGH,export,4 export events (7.84% of activity),Export activity detected (potential data exfiltration),80
+billing_14,HIGH,export,1 export events (1.54% of activity),Export activity detected (potential data exfiltration),80
+billing_15,HIGH,export,2 export events (3.12% of activity),Export activity detected (potential data exfiltration),80
+billing_17,HIGH,export,2 export events (2.94% of activity),Export activity detected (potential data exfiltration),80
+billing_18,HIGH,export,4 export events (7.69% of activity),Export activity detected (potential data exfiltration),80
+billing_19,HIGH,export,1 export events (1.45% of activity),Export activity detected (potential data exfiltration),80
+billing_20,HIGH,export,1 export events (1.32% of activity),Export activity detected (potential data exfiltration),80
+billing_21,HIGH,export,4 export events (5.56% of activity),Export activity detected (potential data exfiltration),80
+billing_22,HIGH,export,1 export events (1.54% of activity),Export activity detected (potential data exfiltration),80
+billing_23,HIGH,export,2 export events (3.39% of activity),Export activity detected (potential data exfiltration),80
+billing_25,HIGH,export,1 export events (1.39% of activity),Export activity detected (potential data exfiltration),80
+billing_26,HIGH,export,1 export events (2.08% of activity),Export activity detected (potential data exfiltration),80
+billing_28,HIGH,export,1 export events (1.69% of activity),Export activity detected (potential data exfiltration),80
+billing_29,HIGH,export,3 export events (5.26% of activity),Export activity detected (potential data exfiltration),80
+billing_30,HIGH,export,2 export events (3.92% of activity),Export activity detected (potential data exfiltration),80
+billing_32,HIGH,export,3 export events (4.00% of activity),Export activity detected (potential data exfiltration),80
+billing_33,HIGH,export,2 export events (2.86% of activity),Export activity detected (potential data exfiltration),80
+billing_34,HIGH,export,2 export events (3.03% of activity),Export activity detected (potential data exfiltration),80
+billing_35,HIGH,export,1 export events (1.67% of activity),Export activity detected (potential data exfiltration),80
+billing_37,HIGH,export,1 export events (1.25% of activity),Export activity detected (potential data exfiltration),80
+billing_39,HIGH,export,1 export events (1.33% of activity),Export activity detected (potential data exfiltration),80
+billing_40,HIGH,export,2 export events (3.03% of activity),Export activity detected (potential data exfiltration),80
+billing_6,HIGH,export,4 export events (5.71% of activity),Export activity detected (potential data exfiltration),80
+billing_7,HIGH,export,1 export events (1.69% of activity),Export activity detected (potential data exfiltration),80
+billing_8,HIGH,export,2 export events (3.08% of activity),Export activity detected (potential data exfiltration),80
+billing_9,HIGH,export,4 export events (7.02% of activity),Export activity detected (potential data exfiltration),80
+doctor_1,HIGH,export,3 export events (5.45% of activity),Export activity detected (potential data exfiltration),80
+doctor_11,HIGH,export,1 export events (1.75% of activity),Export activity detected (potential data exfiltration),80
+doctor_12,HIGH,export,1 export events (1.69% of activity),Export activity detected (potential data exfiltration),80
+doctor_14,HIGH,export,1 export events (1.56% of activity),Export activity detected (potential data exfiltration),80
+doctor_15,HIGH,export,2 export events (4.08% of activity),Export activity detected (potential data exfiltration),80
+doctor_16,HIGH,export,4 export events (8.33% of activity),Export activity detected (potential data exfiltration),80
+doctor_17,HIGH,export,1 export events (1.49% of activity),Export activity detected (potential data exfiltration),80
+doctor_19,HIGH,export,2 export events (4.17% of activity),Export activity detected (potential data exfiltration),80
+doctor_2,HIGH,export,2 export events (2.94% of activity),Export activity detected (potential data exfiltration),80
+doctor_20,HIGH,export,1 export events (1.32% of activity),Export activity detected (potential data exfiltration),80
+doctor_21,HIGH,export,1 export events (1.69% of activity),Export activity detected (potential data exfiltration),80
+doctor_24,HIGH,export,2 export events (3.51% of activity),Export activity detected (potential data exfiltration),80
+doctor_26,HIGH,export,1 export events (1.45% of activity),Export activity detected (potential data exfiltration),80
+doctor_27,HIGH,export,2 export events (2.82% of activity),Export activity detected (potential data exfiltration),80
+doctor_28,HIGH,export,2 export events (4.17% of activity),Export activity detected (potential data exfiltration),80
+doctor_3,HIGH,export,1 export events (1.47% of activity),Export activity detected (potential data exfiltration),80
+doctor_31,HIGH,export,1 export events (1.54% of activity),Export activity detected (potential data exfiltration),80
+doctor_34,HIGH,export,2 export events (3.28% of activity),Export activity detected (potential data exfiltration),80
+doctor_36,HIGH,export,1 export events (1.75% of activity),Export activity detected (potential data exfiltration),80
+doctor_38,HIGH,export,1 export events (1.49% of activity),Export activity detected (potential data exfiltration),80
+doctor_40,HIGH,export,2 export events (3.03% of activity),Export activity detected (potential data exfiltration),80
+doctor_5,HIGH,export,1 export events (1.64% of activity),Export activity detected (potential data exfiltration),80
+doctor_7,HIGH,export,1 export events (1.47% of activity),Export activity detected (potential data exfiltration),80
+doctor_8,HIGH,export,1 export events (1.33% of activity),Export activity detected (potential data exfiltration),80
+lab_1,HIGH,export,1 export events (1.82% of activity),Export activity detected (potential data exfiltration),80
+lab_10,HIGH,export,3 export events (4.48% of activity),Export activity detected (potential data exfiltration),80
+lab_11,HIGH,export,2 export events (4.00% of activity),Export activity detected (potential data exfiltration),80
+lab_13,HIGH,export,2 export events (3.12% of activity),Export activity detected (potential data exfiltration),80
+lab_14,HIGH,export,1 export events (1.72% of activity),Export activity detected (potential data exfiltration),80
+lab_15,HIGH,export,1 export events (1.89% of activity),Export activity detected (potential data exfiltration),80
+lab_16,HIGH,export,1 export events (1.41% of activity),Export activity detected (potential data exfiltration),80
+lab_17,HIGH,export,4 export events (6.56% of activity),Export activity detected (potential data exfiltration),80
+lab_18,HIGH,export,1 export events (1.47% of activity),Export activity detected (potential data exfiltration),80
+lab_19,HIGH,export,2 export events (3.57% of activity),Export activity detected (potential data exfiltration),80
+lab_2,HIGH,export,2 export events (2.70% of activity),Export activity detected (potential data exfiltration),80
+lab_20,HIGH,export,2 export events (3.92% of activity),Export activity detected (potential data exfiltration),80
+lab_21,HIGH,export,2 export events (2.90% of activity),Export activity detected (potential data exfiltration),80
+lab_22,HIGH,export,3 export events (5.77% of activity),Export activity detected (potential data exfiltration),80
+lab_25,HIGH,export,1 export events (1.49% of activity),Export activity detected (potential data exfiltration),80
+lab_26,HIGH,export,1 export events (1.37% of activity),Export activity detected (potential data exfiltration),80
+lab_28,HIGH,export,1 export events (1.92% of activity),Export activity detected (potential data exfiltration),80
+lab_29,HIGH,export,2 export events (4.17% of activity),Export activity detected (potential data exfiltration),80
+lab_3,HIGH,export,2 export events (3.51% of activity),Export activity detected (potential data exfiltration),80
+lab_30,HIGH,export,3 export events (5.17% of activity),Export activity detected (potential data exfiltration),80
+lab_31,HIGH,export,3 export events (4.23% of activity),Export activity detected (potential data exfiltration),80
+lab_32,HIGH,export,1 export events (1.49% of activity),Export activity detected (potential data exfiltration),80
+lab_33,HIGH,export,4 export events (7.14% of activity),Export activity detected (potential data exfiltration),80
+lab_35,HIGH,export,1 export events (1.96% of activity),Export activity detected (potential data exfiltration),80
+lab_36,HIGH,export,2 export events (2.82% of activity),Export activity detected (potential data exfiltration),80
+lab_37,HIGH,export,1 export events (1.35% of activity),Export activity detected (potential data exfiltration),80
+lab_38,HIGH,export,3 export events (3.95% of activity),Export activity detected (potential data exfiltration),80
+lab_39,HIGH,export,1 export events (1.82% of activity),Export activity detected (potential data exfiltration),80
+lab_5,HIGH,export,4 export events (5.00% of activity),Export activity detected (potential data exfiltration),80
+lab_8,HIGH,export,1 export events (1.41% of activity),Export activity detected (potential data exfiltration),80
+lab_9,HIGH,export,2 export events (3.28% of activity),Export activity detected (potential data exfiltration),80
+nurse_10,HIGH,export,3 export events (5.26% of activity),Export activity detected (potential data exfiltration),80
+nurse_13,HIGH,export,2 export events (2.86% of activity),Export activity detected (potential data exfiltration),80
+nurse_14,HIGH,export,3 export events (5.08% of activity),Export activity detected (potential data exfiltration),80
+nurse_15,HIGH,export,1 export events (1.75% of activity),Export activity detected (potential data exfiltration),80
+nurse_19,HIGH,export,2 export events (3.77% of activity),Export activity detected (potential data exfiltration),80
+nurse_2,HIGH,export,1 export events (1.92% of activity),Export activity detected (potential data exfiltration),80
+nurse_20,HIGH,export,1 export events (1.28% of activity),Export activity detected (potential data exfiltration),80
+nurse_22,HIGH,export,2 export events (3.17% of activity),Export activity detected (potential data exfiltration),80
+nurse_23,HIGH,export,1 export events (1.35% of activity),Export activity detected (potential data exfiltration),80
+nurse_24,HIGH,export,1 export events (1.92% of activity),Export activity detected (potential data exfiltration),80
+nurse_25,HIGH,export,3 export events (4.17% of activity),Export activity detected (potential data exfiltration),80
+nurse_26,HIGH,export,1 export events (1.45% of activity),Export activity detected (potential data exfiltration),80
+nurse_27,HIGH,export,2 export events (3.45% of activity),Export activity detected (potential data exfiltration),80
+nurse_3,HIGH,export,1 export events (1.43% of activity),Export activity detected (potential data exfiltration),80
+nurse_30,HIGH,export,1 export events (1.82% of activity),Export activity detected (potential data exfiltration),80
+nurse_31,HIGH,export,3 export events (5.26% of activity),Export activity detected (potential data exfiltration),80
+nurse_33,HIGH,export,5 export events (7.81% of activity),Export activity detected (potential data exfiltration),80
+nurse_34,HIGH,export,1 export events (1.52% of activity),Export activity detected (potential data exfiltration),80
+nurse_36,HIGH,export,1 export events (1.64% of activity),Export activity detected (potential data exfiltration),80
+nurse_39,HIGH,export,1 export events (1.85% of activity),Export activity detected (potential data exfiltration),80
+nurse_4,HIGH,export,1 export events (1.25% of activity),Export activity detected (potential data exfiltration),80
+nurse_40,HIGH,export,1 export events (1.49% of activity),Export activity detected (potential data exfiltration),80
+nurse_6,HIGH,export,1 export events (1.75% of activity),Export activity detected (potential data exfiltration),80
+nurse_7,HIGH,export,1 export events (1.56% of activity),Export activity detected (potential data exfiltration),80
+billing_13,HIGH,ml_behavioral_anomaly,IsolationForest detected abnormal behavior pattern,AI detected multivariate behavioral anomaly,90
+billing_5,HIGH,ml_behavioral_anomaly,IsolationForest detected abnormal behavior pattern,AI detected multivariate behavioral anomaly,90
+billing_6,HIGH,ml_behavioral_anomaly,IsolationForest detected abnormal behavior pattern,AI detected multivariate behavioral anomaly,90
+billing_8,HIGH,ml_behavioral_anomaly,IsolationForest detected abnormal behavior pattern,AI detected multivariate behavioral anomaly,90
+doctor_15,HIGH,ml_behavioral_anomaly,IsolationForest detected abnormal behavior pattern,AI detected multivariate behavioral anomaly,90
+doctor_16,HIGH,ml_behavioral_anomaly,IsolationForest detected abnormal behavior pattern,AI detected multivariate behavioral anomaly,90
+lab_4,HIGH,ml_behavioral_anomaly,IsolationForest detected abnormal behavior pattern,AI detected multivariate behavioral anomaly,90
+nurse_33,HIGH,ml_behavioral_anomaly,IsolationForest detected abnormal behavior pattern,AI detected multivariate behavioral anomaly,90

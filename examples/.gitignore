@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Mac
+.DS_Store
+
+# Generated data (don't upload fresh logs)
+hospital_logs.csv
+alerts.csv
+security_report.txt
